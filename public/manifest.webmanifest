@@ -1,0 +1,16 @@
+{
+  "name": "ARS Wellness Center",
+  "short_name": "ARS Wellness",
+  "description": "Psychometric-based career guidance, counselling and higher education planning in Bengaluru and online.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FBF7EE",
+  "theme_color": "#0F5B58",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
