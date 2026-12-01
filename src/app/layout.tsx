@@ -18,7 +18,7 @@ import { FloatingWhatsApp } from "@/components/layout/FloatingWhatsApp";
 import { MotionProvider } from "@/components/ui/MotionPrimitives";
 
 export const viewport: Viewport = {
-  themeColor: "#0F5B58",
+  themeColor: "#0F7D61",
   width: "device-width",
   initialScale: 1,
 };

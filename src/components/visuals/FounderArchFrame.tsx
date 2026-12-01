@@ -15,7 +15,7 @@ interface FounderArchFrameProps {
 /**
  * Signature Arch-Top Portrait Frame.
  * Displays the real photograph when /public/brand/founder.jpg (or founder-desk.jpg) is supplied.
- * Never fabricates or generates a human face—when no file is present, renders an editorial
+ * Never fabricates or generates a human face — when no file is present, renders an editorial
  * architectural arch placeholder clearly marked TODO: REPLACE WITH ORIGINAL.
  */
 export function FounderArchFrame({
@@ -47,10 +47,9 @@ export function FounderArchFrame({
           <img
             src={src}
             alt={alt}
-            width={680}
-            height={850}
             onError={() => setImgFailed(true)}
             className="h-full w-full object-cover object-top"
+            loading="eager"
           />
         ) : (
           /* Intentional editorial placeholder (NO fake human face) using the video's warm-base / cool-focal contrast */

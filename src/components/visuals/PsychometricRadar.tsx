@@ -40,7 +40,7 @@ export function PsychometricRadar({ className = "" }: PsychometricRadarProps) {
             key={r}
             points={`210,${180 - r} ${210 + r},180 210,${180 + r} ${210 - r},180`}
             fill="none"
-            stroke="#1E5C59"
+            stroke="#27856D"
             strokeWidth={idx === 0 ? "1.4" : "1"}
             strokeDasharray={idx % 2 === 1 ? "3 4" : undefined}
           />
@@ -52,14 +52,14 @@ export function PsychometricRadar({ className = "" }: PsychometricRadarProps) {
           cy="180"
           r="95"
           fill="none"
-          stroke="#2BB3AE"
-          strokeOpacity="0.16"
+          stroke="#26C49D"
+          strokeOpacity="0.2"
           strokeWidth="1"
         />
 
         {/* Primary four axes */}
-        <line x1="210" y1="52" x2="210" y2="308" stroke="#1E5C59" strokeWidth="1.25" />
-        <line x1="82" y1="180" x2="338" y2="180" stroke="#1E5C59" strokeWidth="1.25" />
+        <line x1="210" y1="52" x2="210" y2="308" stroke="#27856D" strokeWidth="1.25" />
+        <line x1="82" y1="180" x2="338" y2="180" stroke="#27856D" strokeWidth="1.25" />
 
         {/* Luminous Champagne Gold Radar Polygon (Warm focal on Cool canvas) */}
         <polygon

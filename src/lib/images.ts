@@ -13,13 +13,11 @@ export interface ImageAsset {
 
 export const IMAGES: Record<string, ImageAsset> = {
   founderHero: {
-    // TODO: REPLACE WITH ORIGINAL — Place clean, high-resolution portrait at /public/brand/founder.jpg
     src: "/brand/founder.jpg",
     alt: "Saba Tasneem Ali, Counselling Psychologist and International Career Coach at ARS Wellness Center",
     width: 680,
     height: 850,
-    isPlaceholder: true,
-    todoNote: "TODO: REPLACE WITH ORIGINAL — Supply /public/brand/founder.jpg",
+    isPlaceholder: false,
   },
   founderCandid: {
     // TODO: REPLACE WITH ORIGINAL — Place candid desk/consultation photograph at /public/brand/founder-desk.jpg

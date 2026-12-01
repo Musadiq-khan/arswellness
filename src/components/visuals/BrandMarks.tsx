@@ -7,10 +7,10 @@ export function BrandLogoMark({
   className?: string;
   variant?: "light" | "dark";
 }) {
-  const stemStroke = variant === "dark" ? "#FBF7EE" : "#0F5B58";
+  const stemStroke = variant === "dark" ? "#FBF7EE" : "#0F7D61";
   const ringStroke = "#C9A24B";
-  const leftLeaf = variant === "dark" ? "#2BB3AE" : "#0F5B58";
-  const rightLeaf = variant === "dark" ? "#C9A24B" : "#2BB3AE";
+  const leftLeaf = variant === "dark" ? "#26C49D" : "#0F7D61";
+  const rightLeaf = variant === "dark" ? "#C9A24B" : "#26C49D";
 
   return (
     <svg
@@ -37,7 +37,7 @@ export function BrandLogoMark({
         cx="32"
         cy="15.5"
         r="3.4"
-        fill={variant === "dark" ? "#C9A24B" : "#2BB3AE"}
+        fill={variant === "dark" ? "#C9A24B" : "#26C49D"}
       />
       <path
         d="M32 39C23 38 17 31 18 22C25 23 31 29 32 39Z"
@@ -66,8 +66,8 @@ export function LeafWatermark({
   className?: string;
   variant?: "warm" | "cool";
 }) {
-  const stroke = variant === "cool" ? "#C9A24B" : "#0F5B58";
-  const fill = variant === "cool" ? "#2BB3AE" : "#2BB3AE";
+  const stroke = variant === "cool" ? "#C9A24B" : "#0F7D61";
+  const fill = variant === "cool" ? "#26C49D" : "#26C49D";
   return (
     <svg
       viewBox="0 0 420 420"

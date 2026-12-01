@@ -3,24 +3,24 @@
 @tailwind utilities;
 
 :root {
-  --color-teal-primary: #0f5b58;
-  --color-teal-hover: #0a4543;
-  --color-midnight: #093735;
-  --color-turquoise: #2bb3ae;
-  --color-turquoise-deep: #1a8f8a;
+  --color-teal-primary: #0f7d61;
+  --color-teal-hover: #0c664f;
+  --color-midnight: #125c49;
+  --color-turquoise: #26c49d;
+  --color-turquoise-deep: #149675;
   --color-gold: #c9a24b;
   --color-gold-hover: #b58f3b;
   --color-gold-active: #9e7a2e;
   --color-gold-light: #e9d9a8;
   --color-ivory: #fbf7ee;
   --color-parchment: #f3ecdd;
-  --color-mist: #e9f4f2;
+  --color-mist: #e6f6f0;
   --color-white: #ffffff;
-  --color-ink: #14282a;
-  --color-muted: #56696a;
+  --color-ink: #132e27;
+  --color-muted: #4e6b63;
   --color-border: #e4dac3;
-  --color-border-dark: #1e5c59;
-  --color-success: #2f7d5b;
+  --color-border-dark: #27856d;
+  --color-success: #2f8a64;
   --color-error: #b5473a;
 }
 
@@ -30,20 +30,20 @@
 [data-temp="warm"] {
   --section-bg: #fbf7ee;
   --section-bg-secondary: #f3ecdd;
-  --section-bg-mist: #e9f4f2;
-  --section-text: #14282a;
-  --section-muted: #56696a;
-  --section-accent: #0f5b58;
-  --section-accent-hover: #0a4543;
-  --section-accent-active: #093735;
+  --section-bg-mist: #e6f6f0;
+  --section-text: #132e27;
+  --section-muted: #4e6b63;
+  --section-accent: #0f7d61;
+  --section-accent-hover: #0c664f;
+  --section-accent-active: #125c49;
   --section-accent-text: #fbf7ee;
-  --section-highlight: #1a8f8a;
-  --section-accent-bright: #2bb3ae;
+  --section-highlight: #149675;
+  --section-accent-bright: #26c49d;
   --section-border: #e4dac3;
   --section-hairline: #c9a24b;
-  --section-icon-bg: #e9f4f2;
+  --section-icon-bg: #e6f6f0;
   --section-icon-border: #e4dac3;
-  --section-icon-color: #0f5b58;
+  --section-icon-color: #0f7d61;
   --section-surface: #ffffff;
   background-color: var(--section-bg);
   color: var(--section-text);
@@ -55,41 +55,41 @@
 }
 
 [data-temp="warm"][data-surface="mist"] {
-  --section-bg: #e9f4f2;
-  background-color: #e9f4f2;
+  --section-bg: #e6f6f0;
+  background-color: #e6f6f0;
 }
 
 [data-temp="cool"] {
-  --section-bg: #093735;
-  --section-bg-secondary: #0f5b58;
+  --section-bg: #125c49;
+  --section-bg-secondary: #0f7d61;
   --section-text: #fbf7ee;
-  --section-muted: #c9dfdc;
+  --section-muted: #d3ebe3;
   --section-accent: #c9a24b;
   --section-accent-hover: #b58f3b;
   --section-accent-active: #9e7a2e;
-  --section-accent-text: #093735;
+  --section-accent-text: #125c49;
   --section-highlight: #c9a24b;
   --section-accent-bright: #e9d9a8;
-  --section-border: #1e5c59;
+  --section-border: #27856d;
   --section-hairline: #c9a24b;
   --section-icon-bg: transparent;
   --section-icon-border: #c9a24b;
   --section-icon-color: #c9a24b;
-  --section-surface: #0d4543;
+  --section-surface: #166b55;
   background-color: var(--section-bg);
   color: var(--section-text);
 }
 
 [data-temp="cool"][data-surface="deep-teal"] {
-  --section-bg: #0f5b58;
-  --section-surface: #093735;
-  background-color: #0f5b58;
+  --section-bg: #0f7d61;
+  --section-surface: #125c49;
+  background-color: #0f7d61;
 }
 
 html {
   scroll-behavior: smooth;
   background-color: #fbf7ee;
-  color: #14282a;
+  color: #132e27;
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -109,7 +109,7 @@ html {
 body {
   font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
   background-color: #fbf7ee;
-  color: #14282a;
+  color: #132e27;
   line-height: 1.7;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
@@ -213,7 +213,7 @@ body {
   left: -9999px;
   top: 16px;
   z-index: 100;
-  background: #0f5b58;
+  background: #0f7d61;
   color: #fbf7ee;
   padding: 10px 18px;
   border-radius: 999px;

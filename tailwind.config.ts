@@ -10,15 +10,15 @@ const config: Config = {
     extend: {
       colors: {
         teal: {
-          primary: "#0F5B58",
-          hover: "#0A4543",
-          midnight: "#093735",
-          line: "#1E5C59",
-          mist: "#E9F4F2",
+          primary: "#0F7D61",
+          hover: "#0C664F",
+          midnight: "#125C49",
+          line: "#27856D",
+          mist: "#E6F6F0",
         },
         turquoise: {
-          DEFAULT: "#2BB3AE",
-          deep: "#1A8F8A",
+          DEFAULT: "#26C49D",
+          deep: "#149675",
         },
         gold: {
           DEFAULT: "#C9A24B",
@@ -28,10 +28,10 @@ const config: Config = {
         },
         ivory: "#FBF7EE",
         parchment: "#F3ECDD",
-        ink: "#14282A",
-        muted: "#56696A",
+        ink: "#132E27",
+        muted: "#4E6B63",
         sand: "#E4DAC3",
-        moss: "#2F7D5B",
+        moss: "#2F8A64",
         terracotta: "#B5473A",
         // Semantic temperature-aware CSS variable mappings
         section: {
